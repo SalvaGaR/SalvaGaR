@@ -28,4 +28,5 @@ Board: Nucleo-H723ZG · Tools: STM32CubeIDE, STM32CubeMX
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/salvador-garrigues-ruiz/)
+<a href="https://www.linkedin.com/in/salvador-garrigues-ruiz/"><img src="https://img.shields.io/badge/in-LinkedIn-blue"/></a>
+
